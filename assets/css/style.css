@@ -1,0 +1,21 @@
+ .text-white { color: white;}
+.bg-white { background-color: white;}
+
+ .bg-black {background-color: #000;} 
+ .text-black {color: #000;} 
+
+.bg-dark {
+    background-color: #000 !important;
+    color: #fff !important;
+}
+
+.bg-green{background-color: #67c232;}
+.text-green{color: #67c232;}
+
+
+.candidate_photo {
+    width: 80px;
+    height: 80px;
+    border: 2px solid #67c232;
+    border-radius: 100%;
+}
